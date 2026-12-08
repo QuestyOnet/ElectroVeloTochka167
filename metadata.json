@@ -1,0 +1,6 @@
+{
+  "name": "Электро вело точка 161",
+  "description": "Аренда, выкуп, продажа и ремонт электровелосипедов Wenbox U2 Pro и Liming U2 Pro в Краснодаре. Запчасти и подбор техники.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
