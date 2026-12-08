@@ -59,7 +59,7 @@ export const SITE_MEDIA = {
   wenboxSecondary: './assets/aistudio/photo_1_2026-12-08_17-48-41_20e231f0.jpg',
   limingPrimary: './assets/aistudio/photo_10_2026-12-08_17-48-41_b09ebb94.jpg',
   serviceRepair: './assets/aistudio/photo_2_2026-12-08_17-48-41_567d0092.jpg',
-  serviceSale: './assets/aistudio/photo_7_2026-12-08_17-48-41_87f419d2.jpg',
+  serviceSale: './assets/aistudio/photo_11_2026-12-08_17-48-41_d2c6fe7d.jpg',
   serviceParts: './assets/aistudio/photo_8_2026-12-08_17-48-41_af4ca12b.jpg',
   serviceSelection: './assets/aistudio/photo_3_2026-12-08_17-48-41_a6896316.jpg',
   partsWorkshop: './assets/aistudio/photo_6_2026-12-08_17-48-41_a398058a.jpg',
